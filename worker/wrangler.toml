@@ -1,0 +1,15 @@
+name = "notify-ledger"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+# Free plan is plenty: a handful of requests per day.
+# Set the shared secret with:  npx wrangler secret put SHARED_SECRET
+# Never commit the secret value anywhere.
+
+[[durable_objects.bindings]]
+name = "QUEUE"
+class_name = "Queue"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Queue"]

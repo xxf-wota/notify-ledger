@@ -1,0 +1,5 @@
+.wrangler/
+.dev.vars
+secret.txt
+*.secret
+node_modules/
